@@ -3,8 +3,10 @@ import { Header } from './Header';
 import { WelcomeCard } from './WelcomeCard';
 import { UserInfoCard } from './UserInfoCard';
 import { QuickActionsCard } from './QuickActionsCard';
+import { useNavigate } from 'react-router-dom';
 
 export const Dashboard = ({ usuario, onLogout }) => {
+  const navigate = useNavigate();
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
       <Header onLogout={onLogout} />
@@ -22,6 +24,7 @@ export const Dashboard = ({ usuario, onLogout }) => {
           </div>
         </div>
       </div>
+
     </div>
   );
 };

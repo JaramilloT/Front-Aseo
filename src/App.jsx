@@ -4,7 +4,9 @@ import { LoadingScreen } from './components/LoadingScreen';
 import { LoginForm } from './components/LoginForm';
 import { Dashboard } from './components/Dashboard';
 import { Routes, Route } from 'react-router-dom';
+import VerAforos from './aforos/VerAforos';
 import RegistrarAforo from './aforos/RegistrarAforo';
+
 function App() {
   const { 
     isLoggedIn, 
@@ -32,10 +34,13 @@ function App() {
         path="/registrar-aforo"
         element={<RegistrarAforo />}
       />
+      <Route
+        path="/ver-aforos"
+        element={<VerAforos />}
+      />
     </Routes>
   );
 }
-
   return (
     <LoginForm 
       onLogin={login}
